@@ -1,4 +1,4 @@
-# Figures du papier KBS — version française de travail (LANG = "fr") ; passer LANG = "en" pour la version anglaise.
+# Figures de l'article — version française de travail (LANG = "fr") ; passer LANG = "en" pour la version anglaise.
 import sys, os, numpy as np, pandas as pd, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt

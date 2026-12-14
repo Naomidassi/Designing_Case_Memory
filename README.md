@@ -2,7 +2,7 @@
 
 This repository contains the code, results and figures of the article:
 
-> N. Dassi Tchomté, *Designing Case Memory over the Lifecycle of a Case-Based Reasoner: Cost, Dimensionality and Decision Quality*, submitted to *Knowledge-Based Systems*, 2026.
+> N. Dassi Tchomté, *Designing Case Memory over the Lifecycle of a Case-Based Reasoner: Cost, Dimensionality and Decision Quality*, manuscript submitted for publication, 2026.
 
 The study compares case-memory designs for case-based reasoning (CBR) — seven organizations (flat memory, k-d tree, Ball-tree, VA-file, clustering, case retrieval nets, inverted file) and seven representation formalisms (attribute vector, frame, object, predicates, text, hierarchical, generalized cases) — over the lifecycle of the system. Cost is counted in implementation-independent operations (distance equivalents), retrieval quality (tie-aware recall@k) and decision quality (majority-vote accuracy) are always measured jointly, and the domain knowledge encoded in a formalism is tested against random partitions.
 
