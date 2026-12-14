@@ -4,6 +4,7 @@ title: "Designing Case Memory over the Lifecycle of a Case-Based Reasoner — co
 authors:
   - family-names: "Dassi Tchomté"
     given-names: "Naomi"
+    orcid: "https://orcid.org/0000-0003-2328-8601"
     affiliation: "Department of Computer Engineering, University Institute of Technology, University of Ngaoundéré, Cameroon"
 date-released: 2026-12-12
 license: MIT
@@ -13,6 +14,7 @@ preferred-citation:
   authors:
     - family-names: "Dassi Tchomté"
       given-names: "Naomi"
+      orcid: "https://orcid.org/0000-0003-2328-8601"
   journal: "Knowledge-Based Systems"
   year: 2026
   status: submitted
