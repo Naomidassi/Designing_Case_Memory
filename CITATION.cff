@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article below."
+title: "Designing Case Memory over the Lifecycle of a Case-Based Reasoner — code and results"
+authors:
+  - family-names: "Dassi Tchomté"
+    given-names: "Naomi"
+    affiliation: "Department of Computer Engineering, University Institute of Technology, University of Ngaoundéré, Cameroon"
+date-released: 2026-12-12
+license: MIT
+preferred-citation:
+  type: article
+  title: "Designing Case Memory over the Lifecycle of a Case-Based Reasoner: Cost, Dimensionality and Decision Quality"
+  authors:
+    - family-names: "Dassi Tchomté"
+      given-names: "Naomi"
+  journal: "Knowledge-Based Systems"
+  year: 2026
+  status: submitted
